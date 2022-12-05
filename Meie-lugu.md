@@ -1,4 +1,4 @@
-Leht "Meie lugu" kirjeldab Laukna vaatamisväärsusi ja ajalugu.
+Leht "Meie Lugu" kirjeldab Laukna vaatamisväärsusi ja ajalugu.
 
 ### Ajajoon
 Ajajoon kirjeldab Laukna ajalugu muinasajast 17. sajandini. Ajajoone algne kood pärineb lehelt [W3schools.com](https://www.w3schools.com/howto/howto_css_timeline.asp), mida on siis muudetud. Ülesehitus põhineb _container_'itel, mida saab juurde lisada. Klass `right` ja `left` määravad kummal pool ajajoon kast asub. Näide ühest _container_'ist 
