@@ -10,5 +10,9 @@ Teadete lisamiseks tuleb lihtsalt luua uus `<figure>` ja lisada postri pilt kaus
   <figcaption>Rello otsib uusi lauljaid!</figcaption>
 </figure>
 ```
+ja näeb välja kui
+
+![image](https://user-images.githubusercontent.com/23283668/205645172-449be366-d94f-4782-acdb-4f8e73ec3e1a.png)
+
 
 Lisaks on avalehel lahtiolekuajad, kontaktikast ja teenuste tabel.
