@@ -3,3 +3,5 @@ Laukna raamatukogu on piirkonna ainuke raamatukogu, mis tõttu on selle veebileh
 
 Veebilehe eesmärk on näidata lugejale raamatukokku äsja saabunud raamatuid, teavitada kohalikke sündmustest, tutvustada Laukna ajalugu ning esitleda raamatukogu teenuseid. 
 Lisaks kõigele on loomulikult olemas võimalus raamatukoguga ühendust võtta.
+
+Kõigil lehtedel on ühine `<header>` ja `<footer>`, mille abil saab veebilehel liikuda alamlehtede vahel.
